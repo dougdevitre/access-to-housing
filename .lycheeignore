@@ -24,11 +24,6 @@
 # TLS stack does not trust its certificate chain. Checked by hand 2026-10-18.
 ^https?://(www\.)?housepriceindex\.ca
 
-# TEMPORARY: dougdevitre.github.io/access-to-housing is this project's own site,
-# not a data source. The "Deploy to GitHub Pages" workflow has failed on every
-# run since April 2026, so the docs site 404s. Remove this line once it serves again.
-^https?://dougdevitre\.github\.io/access-to-housing
-
 # BROKEN — needs a human (found 2026-10-23)
 ^https://walkscore\.com/?$
 
