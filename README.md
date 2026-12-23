@@ -810,7 +810,7 @@ access-to-housing/
 <details>
 <summary><strong>Is this an app I can download?</strong></summary>
 
-No — Access to Housing is a **Claude Custom Skill** (a `.zip` file you upload to Claude.ai; see [Quick Start](#-quick-start)). It turns Claude into a specialized PropTech intelligence analyst. There's no separate app, database, or server to run. You ask questions in plain English and get structured, cited analysis back. You can also browse all modules, scoring frameworks, and data sources on the [documentation site](https://dougdevitre.github.io/access-to-housing/).
+No — Access to Housing is a **Claude Custom Skill** (a `.zip` file you upload to Claude.ai; see [Quick Start](#-quick-start)). It turns Claude into a specialized PropTech intelligence analyst. There's no separate app, database, or server to run. You ask questions in plain English and get structured, cited analysis back. You can also browse all modules, scoring frameworks, and data sources in this repo. Start with the [reference pods](docs/reference-pods.md).
 </details>
 
 <details>
