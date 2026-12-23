@@ -32,3 +32,15 @@
 # ("Connection reset by peer" on two runs in a row), so the checker can't reach it.
 # Remove this line once the link check can reach msc.fema.gov again.
 ^https?://msc\.fema\.gov
+
+# knightfrank.com (Knight Frank; assets/data-sources.md) loads normally for a
+# browser-like fetch (checked 2026-12-23), but lychee on the GitHub runner gets
+# "HTTP/2 protocol error" from it (two PR #21 runs in a row, 2026-12-23).
+# A checker problem, not a dead site.
+^https?://(www\.)?knightfrank\.com/?$
+
+# BROKEN — needs a human (found 2026-12-01, issue #19; still failing 2026-12-23).
+# riskfactor.com answers the link checker with a TLS error. assets/api-reference.md
+# names it as the home of First Street's API. Someone needs to confirm where
+# First Street's API lives now and update that line, then remove this entry.
+^https?://(www\.)?riskfactor\.com/?$
