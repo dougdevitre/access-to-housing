@@ -10,7 +10,7 @@
 [![Fair Housing](https://img.shields.io/badge/Fair_Housing-Compliant-2ea44f.svg?style=for-the-badge)](#-fair-housing-compliance)
 [![Modules](https://img.shields.io/badge/Modules-82_Frameworks-orange.svg?style=for-the-badge)](#-reference-pods--82-modules)
 [![Part of Access To](https://img.shields.io/badge/Part_of-Access_To-2D5A7B.svg?style=for-the-badge)](https://dougdevitre.org)
-[![Docs](https://img.shields.io/badge/Docs-GitHub_Pages-222222.svg?style=for-the-badge&logo=github)](https://dougdevitre.github.io/access-to-housing/)
+[![Website](https://img.shields.io/badge/Website-housing.dougdevitre.org-222222.svg?style=for-the-badge)](https://housing.dougdevitre.org)
 
 <br>
 
@@ -302,9 +302,9 @@ Maintainers and forks: `scripts/build-skill-zip.sh` builds the same file into `d
 | *"Displacement risk assessment for East Nashville"* | Community Trust Pod |
 | *"How responsive is code enforcement in my city?"* | Community Trust Pod |
 
-### Option 2: Documentation Site
+### Option 2: Website
 
-Browse the full platform documentation at **[dougdevitre.github.io/access-to-housing](https://dougdevitre.github.io/access-to-housing/)** — searchable, mobile-friendly, with navigable reference pods and resource pages.
+See the overview at **[housing.dougdevitre.org](https://housing.dougdevitre.org)**. The full documentation is in this repo: start with the [reference pods](docs/reference-pods.md) and the [resources](docs/resources.md).
 
 ### Option 3: Reference Library
 
@@ -810,7 +810,7 @@ access-to-housing/
 <details>
 <summary><strong>Is this an app I can download?</strong></summary>
 
-No — Access to Housing is a **Claude Custom Skill** (a `.zip` file you upload to Claude.ai; see [Quick Start](#-quick-start)). It turns Claude into a specialized PropTech intelligence analyst. There's no separate app, database, or server to run. You ask questions in plain English and get structured, cited analysis back. You can also browse all modules, scoring frameworks, and data sources on the [documentation site](https://dougdevitre.github.io/access-to-housing/).
+No — Access to Housing is a **Claude Custom Skill** (a `.zip` file you upload to Claude.ai; see [Quick Start](#-quick-start)). It turns Claude into a specialized PropTech intelligence analyst. There's no separate app, database, or server to run. You ask questions in plain English and get structured, cited analysis back. You can also browse all modules, scoring frameworks, and data sources in this repo. Start with the [reference pods](docs/reference-pods.md).
 </details>
 
 <details>

@@ -25,6 +25,11 @@ All notable changes to the Access to Housing platform are documented here.
 - `assets/international-guide.md` links to CONTRIBUTING.md on GitHub, since the installed skill
   doesn't ship it.
 
+### Fixed
+- README: the Docs badge and the "Documentation Site" link pointed to a GitHub Pages address that has
+  returned an error since April 2026. They now point to housing.dougdevitre.org and to the docs in
+  this repo. The matching skip in `.lycheeignore` is removed.
+
 ## [31.1] — 2026-10-22
 
 ### Added
